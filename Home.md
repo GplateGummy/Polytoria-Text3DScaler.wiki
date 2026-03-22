@@ -51,6 +51,9 @@ Text3DScaler.SetTextAndScale(Text3D, Text, MaxWidth, MaxHeight)
 | `MaxWidth` | `number` | Max width in studs |
 | `MaxHeight` | `number` | Max height in studs |
 
+> Recommended to use 5 - 10 text size.
+> (Bigger text size = glitcher small sized text, Smaller text size = glitcher big sized text)
+
 ---
 
 ## Supported Fonts
