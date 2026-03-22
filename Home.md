@@ -6,6 +6,10 @@ Automatically scales `Text3D` objects to fit within a given width and height, us
 ---
 
 ## Quick Start
+
+> **Recommended:** Use a `FontSize` between 5 and 10 on your Text3D.
+> Too large = glitchy small-sized output. Too small = glitchy large-sized output.
+
 1. Get the module from GitHub
    - **GitHub:** https://github.com/GplateGummy/Polytoria-Text3DScaler/blob/main/Source.lua
    - **Raw GitHub:** https://raw.githubusercontent.com/GplateGummy/Polytoria-Text3DScaler/refs/heads/main/Source.lua
@@ -31,9 +35,6 @@ Text3DScaler.ScaleText(Text3D, MaxWidth, MaxHeight)
 | `MaxWidth` | `number` | Max width in studs |
 | `MaxHeight` | `number` | Max height in studs |
 
-> Recommended to use 5 - 10 text size.
-> (Bigger text size = glitcher small sized text, Smaller text size = glitcher big sized text)
-
 ---
 
 ## `Text3DScaler.SetTextAndScale()`
@@ -50,9 +51,6 @@ Text3DScaler.SetTextAndScale(Text3D, Text, MaxWidth, MaxHeight)
 | `Text` | `string` | New text string |
 | `MaxWidth` | `number` | Max width in studs |
 | `MaxHeight` | `number` | Max height in studs |
-
-> Recommended to use 5 - 10 text size.
-> (Bigger text size = glitcher small sized text, Smaller text size = glitcher big sized text)
 
 ---
 
