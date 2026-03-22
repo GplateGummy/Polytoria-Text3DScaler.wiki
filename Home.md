@@ -21,9 +21,6 @@ local Text3DScaler = require(PATH)
 
 Scales an existing `Text3D` to fit its current text within the given bounds.
 
-> Recommended to use 5 - 10 text size.
-> (Bigger text size = glitcher small sized text, Smaller text size = glitcher big sized text)
-
 ```lua
 Text3DScaler.ScaleText(Text3D, MaxWidth, MaxHeight)
 ```
@@ -33,6 +30,9 @@ Text3DScaler.ScaleText(Text3D, MaxWidth, MaxHeight)
 | `Text3D` | `Text3D` | The Text3D instance to scale |
 | `MaxWidth` | `number` | Max width in studs |
 | `MaxHeight` | `number` | Max height in studs |
+
+> Recommended to use 5 - 10 text size.
+> (Bigger text size = glitcher small sized text, Smaller text size = glitcher big sized text)
 
 ---
 
