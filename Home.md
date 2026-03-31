@@ -1,5 +1,5 @@
 # Text3DScaler
-**Version:** V1 | **Author:** GplateGam
+**Version:** V1.11 | **Author:** GplateGam
 
 Automatically scales `Text3D` objects to fit within a given width and height, using per-character width tables for accurate sizing across multiple fonts.
 
